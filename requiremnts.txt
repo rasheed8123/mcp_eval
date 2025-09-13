@@ -1,0 +1,6 @@
+fastmcp
+database-schema
+sqlalchemy
+pydantic
+python-dotenv
+openai
